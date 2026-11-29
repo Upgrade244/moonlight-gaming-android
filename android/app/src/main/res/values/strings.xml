@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Moonlight Gaming</string>
+    <string name="title_activity_main">Moonlight Gaming</string>
+    <string name="package_name">top.workflowpro.power</string>
+    <string name="custom_url_scheme">top.workflowpro.power</string>
+</resources>

@@ -1,0 +1,15 @@
+{
+  "appId": "top.workflowpro.power",
+  "appName": "Moonlight Gaming",
+  "webDir": "www",
+  "server": {
+    "url": "https://power.workflowpro.top",
+    "cleartext": false
+  },
+  "plugins": {
+    "LocalNotifications": {
+      "smallIcon": "ic_stat_icon",
+      "iconColor": "#FF6A00"
+    }
+  }
+}
